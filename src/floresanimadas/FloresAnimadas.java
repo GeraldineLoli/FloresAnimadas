@@ -31,7 +31,7 @@ public class FloresAnimadas extends JPanel {
         public void dibujar(Graphics g) {
 
             // Pétalos amarillos
-            g.setColor(Color.YELLOW);
+            g.setColor(Color.PINK);
             g.fillOval(x, y, 20, 20);
             g.fillOval(x + 20, y, 20, 20);
             g.fillOval(x - 20, y, 20, 20);
@@ -65,7 +65,7 @@ public class FloresAnimadas extends JPanel {
         }
 
         // Animación
-        timer = new Timer(80, e -> {
+        timer = new Timer(20, e -> {
             for (Flor flor : flores) {
                 flor.mover();
             }
