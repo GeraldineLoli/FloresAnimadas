@@ -31,7 +31,7 @@ public class FloresAnimadas extends JPanel {
         public void dibujar(Graphics g) {
 
             // Pétalos amarillos
-            g.setColor(Color.YELLOW);
+            g.setColor(Color.PINK);
             g.fillOval(x, y, 20, 20);
             g.fillOval(x + 20, y, 20, 20);
             g.fillOval(x - 20, y, 20, 20);
