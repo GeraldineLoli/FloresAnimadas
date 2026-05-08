@@ -65,7 +65,7 @@ public class FloresAnimadas extends JPanel {
         }
 
         // Animación
-        timer = new Timer(40, e -> {
+        timer = new Timer(20, e -> {
             for (Flor flor : flores) {
                 flor.mover();
             }
